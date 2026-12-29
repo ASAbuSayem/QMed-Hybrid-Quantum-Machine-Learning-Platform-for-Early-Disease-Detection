@@ -62,6 +62,7 @@ The **angle encoding** applies one *R<sub>Y</sub>* rotation per qubit and gives 
 | `QMed_V1.ipynb` | First version of the platform: data pipeline, quantum models, benchmark and explainability |
 | `QMed_Journal.ipynb` | Full multi-dataset benchmark with statistical testing, validity checks and publication figures |
 | `QMed_Journal_V2.ipynb` | Final benchmark with nested bandwidth tuning, revised validity criteria and the complete result package |
+| [`Clinical_Benchmark/`](Clinical_Benchmark/) | Three-dataset clinical benchmark: code, fold indices and fold-level results |
 
 ## Datasets
 
@@ -81,7 +82,7 @@ All datasets are public (UCI Machine Learning Repository, OpenML and MedMNIST).
 
 ---
 
-<p align="center"><sub>Built with PennyLane, scikit-learn and PyTorch · Results will be added after publication</sub></p>
+<p align="center"><sub>Built with PennyLane, scikit-learn and PyTorch · Fold-level results are in the Clinical_Benchmark folder</sub></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00897B,50:16255C,100:0A0F1E&height=110&section=footer" alt="" width="100%">
