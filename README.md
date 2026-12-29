@@ -16,10 +16,6 @@
   <img src="https://img.shields.io/badge/datasets-5-16255C" alt="5 datasets">
 </p>
 
-<p align="center">
-  <b>Problem Statement SIH26139</b> · Egreen Quanta · MedTech / BioTech / HealthTech · Team <b>Dark-47</b>
-</p>
-
 ---
 
 ## Overview
